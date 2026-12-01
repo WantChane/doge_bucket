@@ -1,5 +1,5 @@
 {
-    "version": "5.2.3",
+    "version": "5.2.4",
     "description": "Blockbench - A low poly 3D model editor",
     "homepage": "https://github.com/JannisX11/blockbench",
     "license": "GPL-3.0-only",
@@ -7,8 +7,8 @@
     "autoupdate": {
         "url": "https://github.com/JannisX11/blockbench/releases/download/v$version/Blockbench_$version_portable.exe#/Blockbench.exe"
     },
-    "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.3/Blockbench_5.2.3_portable.exe#/Blockbench.exe",
-    "hash": "399c86687b568b2ea56fe5f88ac33cf484b3bb168698359747a52ef6d615d218",
+    "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_5.2.4_portable.exe#/Blockbench.exe",
+    "hash": "9cc9d6a0a1fdf0b6489cce543f370d26c67f1f4e6ae218e07d8624bdde7db4cd",
     "shortcuts": [
         [
             "Blockbench.exe",
