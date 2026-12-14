@@ -1,5 +1,5 @@
 {
-    "version": "5.14.4",
+    "version": "5.14.7",
     "description": "",
     "homepage": "https://lertaro.github.io",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.4/Lertaro-Portable.zip",
-            "hash": "bfc07828883d0cbb1188f2e9dcab3b086239cd0566151c8e39e7239149153ae0"
+            "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.14.7/Lertaro-Portable.zip",
+            "hash": "355dfc71fe7e36368862b33c142badce97a338069542f22f14f6f09ee9210124"
         },
         "arm64": {
             "url": "https://github.com/Lertaro/Lertaro/releases/download/v5.6.3/Lertaro-Portable-arm64.zip",
