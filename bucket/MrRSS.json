@@ -1,5 +1,5 @@
 {
-    "version": "1.4.3",
+    "version": "1.4.4",
     "description": "A modern, cross-platform, and free AI RSS reader. 一个现代化、跨平台且免费的 AI RSS 阅读器.",
     "homepage": "https://mrrss.ch3nyang.top/",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     "autoupdate": {
         "url": "https://github.com/WCY-dt/MrRSS/releases/download/v$version/MrRSS-$version-windows-amd64-portable.zip"
     },
-    "url": "https://github.com/WCY-dt/MrRSS/releases/download/v1.4.3/MrRSS-1.4.3-windows-amd64-portable.zip",
-    "hash": "795be233d5839fb5ab7bb2f67d5bb01887a5f7ad995fff51b95c47189b191bcc",
+    "url": "https://github.com/WCY-dt/MrRSS/releases/download/v1.4.4/MrRSS-1.4.4-windows-amd64-portable.zip",
+    "hash": "60867893e1897ef5d5912b4f521595fb78df6886c221d26cb98acbd525539bb6",
     "shortcuts": [
         [
             "MrRSS.exe",
