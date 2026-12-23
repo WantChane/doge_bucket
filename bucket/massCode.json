@@ -1,5 +1,5 @@
 {
-    "version": "6.5.0",
+    "version": "6.5.1",
     "description": "A free, open-source developer workspace. Snippets, notes, HTTP requests, calculations, and dev tools in one local-first app.",
     "homepage": "https://github.com/massCodeIO/massCode",
     "license": "AGPL-3.0",
@@ -13,8 +13,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/massCodeIO/massCode/releases/download/v6.5.0/massCode-6.5.0-x64-portable.exe",
-            "hash": "4282828f973138c5cbd10402cb952ec088cab1e9f378dc29916d7ef42f8382b8"
+            "url": "https://github.com/massCodeIO/massCode/releases/download/v6.5.1/massCode-6.5.1-x64-portable.exe",
+            "hash": "dd7de24ebda9079c9406be7dc3533f2e18c6cebcb86088d1d1b6723d344c7e95"
         }
     },
     "shortcuts": [
