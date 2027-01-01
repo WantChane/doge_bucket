@@ -1,16 +1,16 @@
 {
-    "version": "2.12.7",
+    "version": "2.12.8",
     "description": "一个基于 electron 的音乐软件 ",
     "homepage": "https://github.com/lyswhut/lx-music-desktop",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_x64-green.7z",
-            "hash": "md5:8018636c250d8345413dc5125849530a"
+            "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win_x64-green.7z",
+            "hash": "md5:92e594ca4c4639b29981ba423d02bab1"
         },
         "arm64": {
-            "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.7/lx-music-desktop-v2.12.7-win_arm64-green.7z",
-            "hash": "md5:1c4d1be19c61ba149507c5413af88018"
+            "url": "https://github.com/lyswhut/lx-music-desktop/releases/download/v2.12.8/lx-music-desktop-v2.12.8-win_arm64-green.7z",
+            "hash": "md5:7a4c148db4bf4af2134463993c694757"
         }
     },
     "shortcuts": [
